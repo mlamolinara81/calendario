@@ -59,6 +59,17 @@
     ]
   },
   {
+    "id": "udienza-2027-02-16",
+    "titolo": "Udienza come testimone",
+    "inizio": "2027-02-16T09:30",
+    "fine": "2027-02-16T11:30",
+    "luogo": "Tribunale di Vasto, Via Bachelet",
+    "note": "RGNR 1599/2025 - Procedimento nei confronti di Cirillo Davide (rif. rapporto di prova AQ/011186/25)",
+    "promemoria_minuti": [
+      1440
+    ]
+  },
+  {
     "id": "udienza-2027-05-19",
     "titolo": "Udienza come testimone",
     "inizio": "2027-05-19T11:00",
